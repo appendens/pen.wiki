@@ -1,0 +1,1 @@
+- http://a-guide-to-the-purescript-numeric-hierarchy.readthedocs.io/en/latest/introduction.html
